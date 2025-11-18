@@ -3,7 +3,7 @@ import toast, { Toaster } from 'react-hot-toast';
 import css from './SearchBar.module.css';
 
 export interface SearchBarProps {
-  onSubmit: (username: string) => Promise<void>;
+  onSubmit: (username: string) => void;
 }
 
 function SearchBar({ onSubmit }: SearchBarProps) {
